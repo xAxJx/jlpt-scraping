@@ -1,5 +1,6 @@
 require "open-uri"
 require "nokogiri"
+require "csv"
 
 url = "https://jlptsensei.com/jlpt-n1-grammar-list/"
 
@@ -12,7 +13,7 @@ html_doc = Nokogiri::HTML.parse(html_file) #parse html into Nokogiri object
 grammar_num = html_doc.css(".jl-td-num")
 grammar_en = html_doc.css(".jl-td-gr")
 grammar_jp = html_doc.css(".jl-td-gj")
-grammar_gm = html_doc.css(".jl-td-gj")
+grammar_gm = html_doc.css(".jl-td-gm")
 
 #put each column of table into its own array
 grammar_num_array = []
@@ -51,22 +52,14 @@ puts grammar_gm_array
 
 #https://jlptsensei.com/jlpt-n1-grammar-list/page/#{pagenum}/
 
-=begin 
-grammar_num.each do |element|
-    p element.text
-end
+#put arrays into columns into a CSV file
 
-grammar_en.each do |element|
-    p element.text
-end
+File.open("grammar.csv", "w:UTF-8") do |file|
+    file.write("\uFEFF") #header so UTF kanji symbols show properly
 
-grammar_jp.each do |element|
-    p element.text
+    csv = CSV.new(file, row_sep: "\r\n")
+    csv << ["Number", "Japanese", "English", "Meaning"]
+    grammar_num.zip(grammar_jp, grammar_en, grammar_gm).each do |row|
+        csv << row
+    end
 end
-
-grammar_gm.each do |element|
-    p element.text
-end
-=end
-
-a = "a"
