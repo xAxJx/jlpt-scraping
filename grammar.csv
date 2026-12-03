@@ -1,41 +1,507 @@
-﻿Number,Japanese,English,Meaning
-1,敢えて（あえて）,aete,dare to; daringly; deliberately; purposely ~
-2,あくまでも,akumade mo,to the end; persistently; absolutely; is still very ~
-3,案の定（あんのじょう）,an no jou,just as one thought; as usual; sure enough
-4,あらかじめ,arakajime,beforehand; in advance; previously​
-5,あっての,atte no,which can exist solely due to the presence of; which owes everything to
-6,ばこそ,ba koso,only because ~
-7,ばそれまでだ / たらそれまでだ,ba sore made da / tara sore made da,if… then it’s over
-8,べからず / べからざる,bekarazu / bekarazaru,must not; should not; do not ~
-9,べく,beku,in order to; for the purpose of ~
-10,べくもない,beku mo nai,cannot possibly be ~
-11,べくして,beku shite,as it is bound to (happen); following the natural course
-12,びる / びて / びた,biru / bite / bita,to seem to be; to appear; to behave as ~
-13,ぶり / っぷり,buri / ppuri,style; manner; way​
-14,ぶる / ぶって / ぶった,buru / butte / butta,assuming the air of; behaving like; to pretend / act like ~
-15,だに / だにしない,dani / dani shinai,even; not even ~
-16,だの～だの,dano~dano,and; and the like; and so forth ~
-17,だろうに,darou ni,"(1) surely..., but ~; although... is likely, ~ (2) should have (regret); might / must have been ~"
-18,であれ / であろうと,de are / de arou to,whoever; whatever; however; even ~
-19,であれ～であれ,de are~de are,whether [A] or [B]
-20,でもあり～でもある,demo ari~demo aru,to also be; both… and ~
-21,でも何でもない / くも何ともない（でもなんでもない / くもなんともない）,demo nan demo nai / kumo nan tomo nai,not in the least; nothing like that
-22,でなくてなんだろう,denakute nan darou,must be; is definitely ~
-23,ではあるまいか,dewa arumai ka,isn't it; I wonder if it’s not ~
-24,ではあるまいし,dewa arumai shi,it’s not like; it isn’t as if ~
-25,では済まない（ではすまない）,dewa sumanai,it doesn’t end with just ~; it will take more than ~
-26,どうにも～ない,dou nimo~nai,"not … by any means; no matter how hard one tries, cannot ~"
-27,が早いか（がはやいか）,ga hayai ka,no sooner than; as soon as ~
-28,が/も～なら、～も～だ,"ga/mo~nara, ~mo~da",negative connection/comparison (like father like son)
-29,がましい,gamashii,look like; sound like; approximate; similar to; somewhat like ~
-30,がてら,gatera,while; on the same occasion; at the same time; coincidentally ~
-31,ごとき / ごとく / ごとし,gotoki / gotoku / gotoshi,like; as if; the same as ~
-32,ぐるみ,gurumi,together (with); -wide
-33,羽目になる（はめになる）,hame ni naru,to get stuck with; to end up with (something unpleasant)
-34,ほどのことではない,hodo no koto dewa nai,it's not worth; no need to ~
-35,ほうがましだ,hou ga mashi da,better than; would rather ~
-36,放題（ほうだい）,houdai,doing as one pleases; to one's heart's content; leaving uncontrolled
-37,いかんだ / いかんでは / いかんによっては,ikan da / ikan dewa / ikan ni yotte wa,in accordance with; depending on; whether or not ~
-38,いかんにかかわらず / いかんによらず / いかんをとわず,ikan ni kakawarazu / ikan ni yorazu / ikan o towazu,regardless of; whether or not; doesn't matter whether ~
-39,いかなる,ikanaru,any kind of; every; whatsoever; whatever
-40,いかに,ikani,how; in what way; how much; to what extent
+﻿Number,Japanese,English,Meaning
+,,,
+1,敢えて（あえて）,aete,dare to; daringly; deliberately; purposely ~
+,,,
+2,あくまでも,akumade mo,to the end; persistently; absolutely; is still very ~
+,,,
+3,案の定（あんのじょう）,an no jou,just as one thought; as usual; sure enough
+,,,
+4,あらかじめ,arakajime,beforehand; in advance; previously​
+,,,
+5,あっての,atte no,which can exist solely due to the presence of; which owes everything to
+,,,
+6,ばこそ,ba koso,only because ~
+,,,
+7,ばそれまでだ / たらそれまでだ,ba sore made da / tara sore made da,if… then it’s over
+,,,
+8,べからず / べからざる,bekarazu / bekarazaru,must not; should not; do not ~
+,,,
+9,べく,beku,in order to; for the purpose of ~
+,,,
+10,べくもない,beku mo nai,cannot possibly be ~
+,,,
+11,べくして,beku shite,as it is bound to (happen); following the natural course
+,,,
+12,びる / びて / びた,biru / bite / bita,to seem to be; to appear; to behave as ~
+,,,
+13,ぶり / っぷり,buri / ppuri,style; manner; way​
+,,,
+14,ぶる / ぶって / ぶった,buru / butte / butta,assuming the air of; behaving like; to pretend / act like ~
+,,,
+15,だに / だにしない,dani / dani shinai,even; not even ~
+,,,
+16,だの～だの,dano~dano,and; and the like; and so forth ~
+,,,
+17,だろうに,darou ni,"(1) surely..., but ~; although... is likely, ~ (2) should have (regret); might / must have been ~"
+,,,
+18,であれ / であろうと,de are / de arou to,whoever; whatever; however; even ~
+,,,
+19,であれ～であれ,de are~de are,whether [A] or [B]
+,,,
+20,でもあり～でもある,demo ari~demo aru,to also be; both… and ~
+,,,
+21,でも何でもない / くも何ともない（でもなんでもない / くもなんともない）,demo nan demo nai / kumo nan tomo nai,not in the least; nothing like that
+,,,
+22,でなくてなんだろう,denakute nan darou,must be; is definitely ~
+,,,
+23,ではあるまいか,dewa arumai ka,isn't it; I wonder if it’s not ~
+,,,
+24,ではあるまいし,dewa arumai shi,it’s not like; it isn’t as if ~
+,,,
+25,では済まない（ではすまない）,dewa sumanai,it doesn’t end with just ~; it will take more than ~
+,,,
+26,どうにも～ない,dou nimo~nai,"not … by any means; no matter how hard one tries, cannot ~"
+,,,
+27,が早いか（がはやいか）,ga hayai ka,no sooner than; as soon as ~
+,,,
+28,が/も～なら、～も～だ,"ga/mo~nara, ~mo~da",negative connection/comparison (like father like son)
+,,,
+29,がましい,gamashii,look like; sound like; approximate; similar to; somewhat like ~
+,,,
+30,がてら,gatera,while; on the same occasion; at the same time; coincidentally ~
+,,,
+31,ごとき / ごとく / ごとし,gotoki / gotoku / gotoshi,like; as if; the same as ~
+,,,
+32,ぐるみ,gurumi,together (with); -wide
+,,,
+33,羽目になる（はめになる）,hame ni naru,to get stuck with; to end up with (something unpleasant)
+,,,
+34,ほどのことではない,hodo no koto dewa nai,it's not worth; no need to ~
+,,,
+35,ほうがましだ,hou ga mashi da,better than; would rather ~
+,,,
+36,放題（ほうだい）,houdai,doing as one pleases; to one's heart's content; leaving uncontrolled
+,,,
+37,いかんだ / いかんでは / いかんによっては,ikan da / ikan dewa / ikan ni yotte wa,in accordance with; depending on; whether or not ~
+,,,
+38,いかんにかかわらず / いかんによらず / いかんをとわず,ikan ni kakawarazu / ikan ni yorazu / ikan o towazu,regardless of; whether or not; doesn't matter whether ~
+,,,
+39,いかなる,ikanaru,any kind of; every; whatsoever; whatever
+,,,
+40,いかに,ikani,how; in what way; how much; to what extent
+,,,
+41,いかにも,ikani mo,indeed; really; truly; just (like); very; extremely ~
+,,,
+42,いずれにしても / いずれにしろ / いずれにせよ,izure ni shitemo / izure ni shiro / izure ni seyo,anyhow; anyway; either way; in any case ~
+,,,
+43,じみた,jimita,to become; to appear like; to look like; tainted with ~
+,,,
+44,か否か（かいなか）,ka ina ka,whether or not ~
+,,,
+45,かと思いきや（かとおもいきや）,ka to omoikiya,"contrary to expectations; or so we thought, but ~"
+,,,
+46,限りだ（かぎりだ）,kagiri da,to feel strongly
+,,,
+47,甲斐もなく（かいもなく）,kai mo naku,despite; even though ~
+,,,
+48,可能性がある（かのうせいがある）,kanousei ga aru,may/might; there’s a possibility that ~
+,,,
+49,からある / からする / からの,kara aru / kara suru / kara no,at least; as much as; as many as ~
+,,,
+50,かれ～かれ,kare~kare,sooner or later; more or less
+,,,
+51,かたがた,katagata,while; at the same time; incidentally; for the purpose of ~
+,,,
+52,かたわら,katawara,while; besides; at the same time; in addition
+,,,
+53,かつて,katsute,once; before; formerly; ever; former; ex-
+,,,
+54,嫌いがある（きらいがある）,kirai ga aru,bad habit; to have a tendency to ~
+,,,
+55,切りがない（きりがない）,kiri ga nai,endless; boundless; going on forever​; there’s no end to ~
+,,,
+56,きっての,kitte no,the most / greatest … of all
+,,,
+57,極まる / 極まりない（きわまる / きわまりない）,kiwamaru / kiwamarinai,extremely; very ~
+,,,
+58,こそあれ,koso are,although; even though ~
+,,,
+59,こそすれ,koso sure,and; although; but ~
+,,,
+60,こそ「～が・けれど」,koso~ga/keredo,but; although (emphasis)
+,,,
+61,ことごとく,koto gotoku,altogether; entirely; completely ~
+,,,
+62,ことこの上ない / この上ない / この上なく（ことこのうえない / このうえない / このうえなく）,koto kono ue nai / kono ue nai / kono ue naku,the most of all; the best; nothing is more ... than ~
+,,,
+63,こともあって,koto mo atte,partly because; also because of; plus the reason for ~
+,,,
+64,ことなしに,koto nashi ni,without doing something
+,,,
+65,ことのないように,koto no nai you ni,so as not to; to not ~
+,,,
+66,こととて,koto tote,because; since ~
+,,,
+67,くらいなら,kurai nara,rather than (do ...)​
+,,,
+68,くらいのものだ,kurai no mono da,only (emphasis)
+,,,
+69,までだ / までのことだ,made da / made no koto da,only; just; nothing else
+,,,
+70,までもない / までもなく,made mo nai / made mo naku,there's no need to; it’s not necessary to ~
+,,,
+71,まじき,majiki,should not; must not ~
+,,,
+72,まくる,makuru,to do over and over again; to do relentlessly
+,,,
+73,まみれ,mamire,covered with; stained; smeared with ~
+,,,
+74,まるっきり,marukkiri,completely; absolutely; totally; (not) at all​ ~
+,,,
+75,めく,meku,seems; show signs of; to have the appearance of ~
+,,,
+76,も同然だ（もどうぜんだ）,mo douzen da,just like; same as ~
+,,,
+77,もさることながら,mo saru koto nagara,"one may well say so, but~; not only... but also ~"
+,,,
+78,もしないで,mo shinai de,without even doing ~
+,,,
+79,もはや,mohaya,already; now; no longer; not anymore
+,,,
+80,もので,mono de,because; for that reason
+,,,
+81,ものを,mono o,if only; I wish; I'm sorry it's not actually (regret)
+,,,
+82,ものと思われる / ものと見られる（ものとおもわれる / ものとみられる）,mono to omowareru / mono to mirareru,to think; to suppose; it is believed/expected that ~
+,,,
+83,ものとする,mono to suru,shall; to assume; understood as ~
+,,,
+84,ものとして,mono toshite,to assume; to suppose; on the presumption that ~
+,,,
+85,もしくは,moshikuwa,or; otherwise
+,,,
+86,んばかりに,n bakari ni,as if; as though ~
+,,,
+87,んがために,n ga tame ni,in order to ~
+,,,
+88,ながらに / ながらの,nagara ni / nagara no,while; during; without change; performed in this condition
+,,,
+89,ないまでも,nai made mo,not to say; although it does not reach the level of ~
+,,,
+90,ないものでもない,nai mono demo nai,is not entirely impossible
+,,,
+91,ないものか / ないものだろうか,nai mono ka / nai mono darou ka,isn't there; can’t we…?; can’t I…?
+,,,
+92,ないとも限らない（ないともかぎらない）,nai tomo kagiranai,not necessarily; I can't say that; maybe; might ~
+,,,
+93,なくしては,nakushite wa,cannot do without ~
+,,,
+94,並み（なみ）,nami,average; ordinary; same level as; equal to; on par with ~
+,,,
+95,なんという / なんと / なんて,nan to iu / nanto / nante,"how (beautiful, etc.); what a ~"
+,,,
+96,何しろ（なにしろ）,nani shiro,at any rate; after all; anyhow; anyway; in any case; because; as you know ~
+,,,
+97,ならでは,nara dewa,distinctive of; uniquely applying to; special to ~
+,,,
+98,ならいざしらず / はいざしらず,nara iza shirazu / wa iza shirazu,I don't know about ... but; it may be possible for ... but ~
+,,,
+99,なり,nari,as soon as; right after ~
+,,,
+100,なりに / なりの,nari ni / nari no,suitable; in one's own way/style
+,,,
+101,なりとも,nari tomo,at least; even just a little (adverbial particle)
+,,,
+102,なり～なり,nari~nari,[A] or [B] or something; for instance ~
+,,,
+103,なしに / なしで,nashi ni / nashi de,without; without doing ~
+,,,
+104,に,ni,and; in addition to; the combination of ~
+,,,
+105,に値する（にあたいする）,ni atai suru,to be worth; to be worthy of; to deserve; to merit​ ~
+,,,
+106,にあって,ni atte,at; on; during; in the condition of​ ~
+,,,
+107,に引き換え（にひきかえ）,ni hikikae,compared to; in contrast to; unlike; while; whereas ~
+,,,
+108,に至る / に至った（にいたる / にいたった）,ni itaru / ni itatta,leads to; come to a conclusion
+,,,
+109,に至るまで（にいたるまで）,ni itaru made,as far as; up until; everything from ... to ~
+,,,
+110,に至っても（にいたっても）,ni itattemo,even if; even though; although something reached the point ~
+,,,
+111,に至っては（にいたっては）,ni ittate wa,when it comes to; as for ~
+,,,
+112,に言わせれば（にいわせれば）,ni iwasereba,if you ask; if one may say ~
+,,,
+113,に限ったことではない（にかぎったことではない）,ni kagitta koto dewa nai,not limited to only ~
+,,,
+114,にかかっては / にかかったら / にかかると / かかれば,ni kakatte wa / ni kakattara / ni kakaru to / kakareba,"when handled by (N), becomes a completely different result"
+,,,
+115,にかかっている,ni kakatteiru,depending on; to depend on; whether or not
+,,,
+116,にかこつけて,ni kako tsukete,to use as a pretext; to use as an excuse
+,,,
+117,にかまけて,ni kamakete,to be too busy; to focus / concentrate only on ~
+,,,
+118,に難くない（にかたくない）,ni katakunai,"easy to do; it’s not hard to (imagine, understand, guess)"
+,,,
+119,にまつわる,ni matsuwaru,to be related to; to concern; associated with ~
+,,,
+120,に則って（にのっとって）,ni nottotte,based on; according to; in accordance with ~
+,,,
+121,に先駆けて（にさきがけて）,ni sakigakete,prior to; to be the first (pioneer); being ahead of ~
+,,,
+122,に忍びない（にしのびない）,ni shinobinai,cannot bring oneself (to do); unable to bear ~
+,,,
+123,にしたところで / としたところで,ni shita tokoro de / to shita tokoro de,even if; even supposing that ~
+,,,
+124,にして,ni shite,"at / on / under certain conditions (time, position, age, number of times)"
+,,,
+125,に即して（にそくして）,ni sokushite,according to; in keeping with; to be based on ~
+,,,
+126,に耐える / に耐えない（にたえる / にたえない）,ni taeru / ni taenai,worth doing; can do; cannot bear doing ~
+,,,
+127,に足らない / に足りない（にたらない / にたりない）,ni taranai / ni tarinai,cannot; not worthy; not worth doing ~
+,,,
+128,に足る / に足りる（にたる / にたりる）,ni taru / ni tariru,can do; worthy; worth doing
+,,,
+129,に照らして（にてらして）,ni terashite,according to; in view of; in light of ~
+,,,
+130,にとどまらず,ni todomarazu,not limited to; not only… but also ~
+,,,
+131,には無理がある（にはむりがある）,ni wa muri ga aru,difficult to do; is unreasonable / unrealistic / impossible
+,,,
+132,によらず,ni yorazu,regardless of ~
+,,,
+133,に～を重ねて（に～をかさねて）,ni~o kasanete,"success after continuous (effort, work, adjustments, etc.)"
+,,,
+134,にもほどがある,nimo hodo ga aru,there is a limit to what is acceptable; to go too far
+,,,
+135,にも増して（にもまして）,nimo mashite,more than…; above ~
+,,,
+136,には当たらない（にはあたらない）,niwa ataranai,it’s not worth; there’s no need to; does not correspond to ~
+,,,
+137,には及ばない（にはおよばない）,niwa oyobanai,there is no need to; unnecessary; no match for ~
+,,,
+138,の至り（のいたり）,no itari,utmost; extremely ~
+,,,
+139,の極み（のきわみ）,no kiwami,utmost; extremely ~
+,,,
+140,のなんのって,no nan notte,extremely ~ (cannot be expressed in words)
+,,,
+141,のやら / ものやら / ことやら,no yara / mono yara / koto yara,I wonder...; unsure; I don’t know ~
+,,,
+142,のやら～のやら,no yara~no yara,or ~ (I don't know)
+,,,
+143,を踏まえて（をふまえて）,o fumaete,to be based on; to take into account ~
+,,,
+144,を経て（をへて）,o hete,through; by way of; after; via ~
+,,,
+145,を控えて（をひかえて）,o hikaete,to be soon; the time has come to; nearby; ahead of ~
+,,,
+146,をいいことに,o ii koto ni,to take advantage of ~
+,,,
+147,を顧みず / も顧みず（をかえりみず / もかえりみず）,o kaerimizu / mo kaerimizu,despite; without considering; not worrying about; regardless of ~
+,,,
+148,を限りに（をかぎりに）,o kagiri ni,starting from; the last time (ending a continued action)
+,,,
+149,を兼ねて（をかねて）,o kanete,also for the purpose of ~
+,,,
+150,を皮切りに（をかわきりに）,o kawakiri ni,one after another; starting with ~
+,,,
+151,を機に（をきに）,o ki ni,as an opportunity/chance to ~
+,,,
+152,を禁じ得ない（をきんじえない）,o kinji enai,can’t help but; can’t refrain from ~
+,,,
+153,をものともせずに,o mono tomo sezuni,in defiance of; not losing to / afraid / worrying about ~
+,,,
+154,をもって / をもちまして,o motte / o mochimashite,by means of; with; on / at / as of (time)​
+,,,
+155,をおいて～ない,o oite~nai,"only; can only be; there is no alternative, only ~"
+,,,
+156,を押して / を押し切って（をおして / をおしきって）,o oshite / o oshikitte,to overcome (opposition); to push past ~
+,,,
+157,を境に（をさかいに）,o sakai ni,since ~ (indicates a large change before & after)
+,,,
+158,を余儀なくされる（をよぎなくされる）,o yogi naku sareru,to be forced to do something because one has no other choice
+,,,
+159,をよそに,o yoso ni,despite; without regards to ~
+,,,
+160,を前提として（をぜんていとして）,o zentei toshite,with the intention to; on the condition / assumption ~
+,,,
+161,思いをする（おもいをする）,omoi o suru,to think; to feel ~
+,,,
+162,折に（おりに）,ori ni,when; at the time; on the occasion ~
+,,,
+163,およそ,oyoso,about; roughly; generally; approximately; completely​ ~
+,,,
+164,さ,sa,ending particle; indicates assertion
+,,,
+165,さも,samo,"really (seem, appear, etc.); truly; as if ~"
+,,,
+166,さもないと,samonaito,otherwise; or else; if not ~
+,,,
+167,さぞ,sazo,surely; certainly; no doubt; indeed​ ~
+,,,
+168,始末だ（しまつだ）,shimatsu da,end up; in the end; as a result (negative)
+,,,
+169,そばから,soba kara,as soon as; right after​ ~
+,,,
+170,そびれる,sobireru,to miss a chance; to fail to do ~
+,,,
+171,損なう / 損ねる / 損じる（そこなう / そこねる / そんじる）,sokonau / sokoneru / sonjiru,to do something wrong; by mistake; to miss a chance; to fail to ~
+,,,
+172,術がない（すべがない）,sube ga nai,there is no way / means; cannot do ~
+,,,
+173,すら / ですら,sura / de sura,even ~ (with emphasis)
+,,,
+174,た弾みに / た拍子に（たはずみに / たひょうしに）,ta hazumi ni / ta hyoushi ni,"the moment [A], unintentionally / inadvertently caused something to happen"
+,,,
+175,たことにする / たことになる,ta koto ni suru / ta koto ni naru,pretend to; see things as untrue; contrary to the truth ~
+,,,
+176,たところで,ta tokoro de,"even if; no matter (who, what, when, where, why, how)"
+,,,
+177,たつもりはない,ta tsumori wa nai,have no intention to / didn't mean to ~
+,,,
+178,ただ～のみだ,tada~nomi da,all we can do is; can do nothing but; only ~
+,,,
+179,ためしがない,tameshi ga nai,is never the case; has never happened; I have never seen or heard of ~
+,,,
+180,たら最後 / たが最後（たらさいご / たがさいご）,tara saigo / taga saigo,if you do... negative result
+,,,
+181,たら～たで,tara~tade,if / in the case... of course / should ~
+,,,
+182,たら～ところだ,tara~tokoro da,"if... (counterfactual condition), then would be ~"
+,,,
+183,たりとも,tari tomo,not even; not any ~
+,,,
+184,たるもの / たる,taru mono / taru,(those) who are; (that) which is; in the capacity of ... should ~
+,,,
+185,て敵わない（てかなわない）,te kanawanai,can't bear to; unable to; troublesome to; can’t stand to ~
+,,,
+186,てからというもの,te kara to iu mono,ever since ~
+,,,
+187,てみせる,te miseru,I’ll do my best; I'll definitely do; I'll show you ~
+,,,
+188,てしかるべきだ,te shikaru beki da,should; appropriate; it is natural to do ~
+,,,
+189,て済むことではない（てすむことではない）,te sumu koto dewa nai,~ is not enough to solve the problem; cannot be resolved by ~
+,,,
+190,てやまない,te yamanai,always; never stop; can’t help but ~
+,,,
+191,手前（てまえ）,temae,considering; before; in front of; one’s standpoint
+,,,
+192,てもどうにもならない,temo dou ni mo naranai,it's no use; can't do anything
+,,,
+193,ても差し支えない（てもさしつかえない）,temo sashitsukaenai,can ~; it’s okay if ~ (indicates permission or compromise)
+,,,
+194,ても知らない（てもしらない）,temo shiranai,if (you) continue... you'll end up / I don't care about it
+,,,
+195,と相まって（とあいまって）,to aimatte,"together with..., more; because of the influence of..., more ~"
+,,,
+196,とあれば,to areba,if it is the case that; if ~
+,,,
+197,とあって,to atte,due to the fact that; because of ~
+,,,
+198,とばかりに,to bakari ni,as if to say; as though~
+,,,
+199,といえども,to ie domo,even if; even though; despite ~
+,,,
+200,と言えなくもない（といえなくもない）,to ienaku mo nai,one can even say that; it can also be said that ~
+,,,
+201,といい～といい,to ii~to ii,both ... and; not only ... also; whether it be ... or ~
+,,,
+202,といったらない,to ittara nai,extremely; very; nothing more ... than this; as ... as it could possibly be
+,,,
+203,という,to iu,all; every single ~ (no exceptions)
+,,,
+204,というか～というか,to iu ka~to iu ka,or rather; or perhaps I should say; I mean ~
+,,,
+205,というもの,to iu mono,during; for; since; over a period of time
+,,,
+206,というところだ / といったところだ,to iu tokoro da / to itta tokoro da,at the most; no more than​; at best; roughly; about ~
+,,,
+207,というわけだ,to iu wake da,that's why; no wonder; this means; it is the case that ~
+,,,
+208,というわけではない,to iu wake dewa nai,it’s not that; it doesn’t mean that ~
+,,,
+209,といわず～といわず,to iwazu~to iwazu,"both; not only A or B, but (overall) ~"
+,,,
+210,ときている,to kiteiru,because of ~
+,,,
+211,とみると,to miru to,"as soon as one realizes ..., then ~"
+,,,
+212,と見るや（とみるや）,to miru ya,at the sight of; upon seeing; after confirming ~
+,,,
+213,となると / となれば,to naru to / to nareba,when it comes to; in such a case; if that happens
+,,,
+214,とされる,to sareru,is considered to; it is said that ~
+,,,
+215,ときたら,tokitara,when it comes to; concerning ~
+,,,
+216,ところを,tokoro o,although (it is a certain time/condition); even though normally
+,,,
+217,ともあろうものが,tomo arou mono ga,of all people (expression showing surprise at a high standing person's misbehavior)
+,,,
+218,ともなく / ともなしに,tomo naku / tomo nashi ni,somehow; without knowing; without thinking; unconsciously​ ~
+,,,
+219,ともすれば,tomo sureba,apt to (do); tend to; liable to; prone to ~
+,,,
+220,とも～とも,tomo~tomo,unable to draw a conclusion; unable to judge
+,,,
+221,とりわけ,toriwake,especially; above all ~
+,,,
+222,としたことが,toshita koto ga,"of all people, who would have thought?"
+,,,
+223,とっさに,tossa ni,at once; right away; promptly
+,,,
+224,とて,tote,even; even if/though ~
+,,,
+225,とは,towa,I didn't know; I was surprised that; the fact that ~
+,,,
+226,とはいえ,towa ie,though; although; be that as it may; nonetheless
+,,,
+227,とは比べものにならない（とはくらべものにならない）,towa kurabemono ni naranai,can't compare with ~
+,,,
+228,とは打って変わって / とは打って変わり（とはうってかわって / とはうってかわり）,towa utte kawatte / to wa utte kawari,unlike; totally different; very different from ~
+,,,
+229,つ～つ,tsu~tsu,and ~ (indicates two contrasting actions)
+,,,
+230,尽くす（つくす）,tsukusu,to use up (completely without anything remaining); to exhaust; to run out of ~
+,,,
+231,ってば / ったら,tteba / ttara,speaking of; I told you already; come on (annoyance / dissatisfaction)
+,,,
+232,うちに入らない（うちにはいらない）,uchi ni hairanai,not really; can't be regarded as ~
+,,,
+233,わ,wa,feminine sentence ending particle
+,,,
+234,はどうであれ,wa dou de are,however; whatever​ ~
+,,,
+235,はおろか,wa oroka,let alone; not to mention; needless to say ~
+,,,
+236,はさておき,wa sateoki,setting aside ~
+,,,
+237,はそっちのけで / をそっちのけで,wa socchinoke de / o socchinoke de,ignoring (one thing) for (another)​​; instead of ~
+,,,
+238,わ〜わで,wa~wade,and (listing negative things happening at the same time)
+,,,
+239,や否や（やいなや）,ya ina ya,as soon as; the moment ~
+,,,
+240,やしない,ya shinai,"should do, but don't; absolutely not; there's no way ~"
+,,,
+241,やれ～やれ,yare~yare,pattern to give two representative examples (usually negative)
+,,,
+242,ようが / ようと,you ga / you to,even if; no matter how/what ~
+,,,
+243,ようが～ようが / ようと～ようと,you ga~you ga / you to~you to,no matter; whether; even if [A] or [B]
+,,,
+244,ようによっては / ようでは,you ni yotte wa / you dewa,depending on the way; depending on how; according to how ~
+,,,
+245,ようにも～ない,you nimo~nai,even if I wanted to… I couldn’t ~
+,,,
+246,ようと～まいと / ようが～まいが,you to~mai to / you ga~mai ga,whether or not; regardless
+,,,
+247,ゆえに,yue ni,therefore; consequently​; because of; due to ~
+,,,
+248,ぞ・ぜ,zo / ze,ending particle; adds force or indicates command
+,,,
+249,ずじまい,zu jimai,ended up not doing ~
+,,,
+250,ずにはおかない / ないではおかない,zu niwa okanai / nai dewa okanai,will definitely/certainly do something; cannot not ~
+,,,
+251,ずには済まない / ないでは済まない（ずにはすまない / ないではすまない）,zu niwa sumanai / nai dewa sumanai,must; will definitely; can’t help but to ~
+,,,
+252,ずとも,zu tomo,even without doing; even without being​ ~
+,,,
+253,ずくめ,zukume,completely; entirely; nothing but ~
